@@ -1,33 +1,96 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/genome-browser-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/genome-browser-light.svg">
-  <img alt="IGV Genome Browser profile for @guoyingwei6" src="assets/genome-browser-dark.svg" width="100%">
+  <img alt="IGV Genome Browser profile for @guoyingwei6 featuring Genomics × AI annotation tracks and 52-week commit coverage" src="assets/genome-browser-dark.svg" width="100%">
 </picture>
 
-> Population genomicist by training, zero-VPS tool builder by habit.  
-> *遇事不决，先写个 Agent Skill 或 Cloudflare Worker。*
+> Population genomicist by training, curious tool-builder by habit.  
+> *白天研究基因组，顺手把科研与日常里的小痛点做成工具。*
 
-```vcf
-##fileformat=PROFILE_VCF_v4.2
-##SAMPLE=<ID=guoyingwei6,Habitat="Beijing",VPS=0>
-##STACK=<Lang="Python+TS",Infra="Cloudflare-Free">
-##FILTER=<ID=PASS,Desc="Annoyed twice -> new repo">
-#CHROM  LOCUS  PHENOTYPE
-```
+### Track Annotations
 
-| CHROM | LOCUS | PHENOTYPE |
-| --- | --- | --- |
-| `chr1` | [`scientific-research-skills`](https://github.com/guoyingwei6/scientific-research-skills) | Agent workflows for deep literature reading, life-science writing, publication figures & patents |
-| `chr1` | [`paper-podcast`](https://github.com/guoyingwei6/paper-podcast) | Automated weekly bilingual two-host audio podcast generated from paper feeds |
-| `chr1` | [`PaperAlert`](https://github.com/guoyingwei6/PaperAlert) | Crossref journal tracker with auto-translation & Notion sync |
-| `chr2` | [`meno`](https://github.com/guoyingwei6/meno) | Self-hosted flomo-style knowledge hub on Cloudflare Pages, Workers, D1, R2, Vectorize & MCP |
-| `chr2` | [`share-note-cloudflare`](https://github.com/guoyingwei6/share-note-cloudflare) | Serverless Cloudflare Workers + D1 + R2 backend for Obsidian Share Note |
-| `chr2` | [`Xyz2Notion`](https://github.com/guoyingwei6/Xyz2Notion) | Self-hosted Xiaoyuzhou podcast sync, transcription, summaries & mind maps to Notion |
-| `chr2` | [`live-preview-code-scroll`](https://github.com/guoyingwei6/live-preview-code-scroll) | Obsidian plugin keeping fenced code blocks unwrapped & horizontally scrollable |
-| `chr2` | [`codex-project-colors`](https://github.com/guoyingwei6/codex-project-colors) | Lightweight macOS companion giving every Codex desktop sidebar project its own color |
-| `chr3` | [`clash-academic-rules`](https://github.com/guoyingwei6/clash-academic-rules) | Modular Clash / Mihomo / Shadowrocket ruleset for academic direct access & AI routing |
-| `chr3` | [`shadowrocket-lazy-custom`](https://github.com/guoyingwei6/shadowrocket-lazy-custom) | Auto-merged Shadowrocket rules with custom routing overlays |
-| `chr3` | [`doh-ios-profile`](https://github.com/guoyingwei6/doh-ios-profile) | Self-hosted DNS-over-HTTPS profile for iOS |
+<sub><code>##gff-version 3</code> · <code>assembly=GRCh-Me</code> · <code>habitat=Beijing</code> · <code>focus=Genomics × AI</code></sub>
+
+<table>
+  <thead>
+    <tr>
+      <th>Track</th>
+      <th>Repository</th>
+      <th>Annotation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="3"><strong>Personal Sites</strong></td>
+      <td><a href="https://github.com/guoyingwei6/guoyingwei6.github.io"><code>guoyingwei6.github.io</code></a></td>
+      <td>Minimalist academic homepage &amp; technical notes built with Astro</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/moire"><code>moire</code></a></td>
+      <td>Personal memo blog synced from Apple Notes &amp; channels</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/exif-photo-blog"><code>exif&#8209;photo&#8209;blog</code></a></td>
+      <td>Photo blog with camera EXIF metadata &amp; custom Chinese/location sync</td>
+    </tr>
+    <tr>
+      <td rowspan="5"><strong>Daily Tools</strong></td>
+      <td><a href="https://github.com/guoyingwei6/meno"><code>meno</code></a></td>
+      <td>Self-hosted flomo-style knowledge hub on Cloudflare Workers, D1, R2 &amp; MCP</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/share-note-cloudflare"><code>share&#8209;note&#8209;cloudflare</code></a></td>
+      <td>Serverless Cloudflare Workers + D1 + R2 backend for Obsidian Share Note</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/Xyz2Notion"><code>Xyz2Notion</code></a></td>
+      <td>Xiaoyuzhou podcast sync, transcription, summaries &amp; mind maps to Notion</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/live-preview-code-scroll"><code>live&#8209;preview&#8209;code&#8209;scroll</code></a></td>
+      <td>Obsidian plugin for unwrapped, horizontally scrollable code blocks</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/codex-project-colors"><code>codex&#8209;project&#8209;colors</code></a></td>
+      <td>macOS companion giving each Codex desktop sidebar project its own color</td>
+    </tr>
+    <tr>
+      <td rowspan="3"><strong>Net Routing</strong></td>
+      <td><a href="https://github.com/guoyingwei6/clash-academic-rules"><code>clash&#8209;academic&#8209;rules</code></a></td>
+      <td>Modular Clash / Mihomo / Shadowrocket ruleset for academic &amp; AI routing</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/shadowrocket-lazy-custom"><code>shadowrocket&#8209;lazy&#8209;custom</code></a></td>
+      <td>Auto-merged Shadowrocket rules with custom routing overlays</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/doh-ios-profile"><code>doh&#8209;ios&#8209;profile</code></a></td>
+      <td>Self-hosted DNS-over-HTTPS profile for iOS</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><strong>Word Learning</strong></td>
+      <td><a href="https://github.com/guoyingwei6/remix-words-funny"><code>remix&#8209;words&#8209;funny</code></a></td>
+      <td>Full-stack English vocabulary learning web app</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/my-ielts"><code>my&#8209;ielts</code></a></td>
+      <td>Curated IELTS vocabulary, grammar &amp; synonym study notes</td>
+    </tr>
+    <tr>
+      <td rowspan="3"><strong>Research Workflows</strong></td>
+      <td><a href="https://github.com/guoyingwei6/scientific-research-skills"><code>scientific&#8209;research&#8209;skills</code></a></td>
+      <td>Agent workflows for deep literature reading, writing, figures &amp; patents</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/paper-podcast"><code>paper&#8209;podcast</code></a></td>
+      <td>Automated weekly bilingual two-host audio podcast from paper feeds</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/PaperAlert"><code>PaperAlert</code></a></td>
+      <td>Crossref journal tracker with auto-translation &amp; Notion sync</td>
+    </tr>
+  </tbody>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sequencing-qc-dark.svg">
@@ -40,9 +103,9 @@
 
 <br>
 
-- **Zero-VPS compulsion:** If it fits inside Cloudflare Workers + D1 + R2 free tier, it is not getting a rented server. `能塞进免费边缘栈的，绝不买 VPS。`
-- **Workflows over one-off prompts:** Repetitive research and reading chores get decomposed into reusable Agent Skills with guardrails, checkpoints, and fallbacks instead of fragile chat prompts.
-- **Local-first & quantified-self habits:** Apple Silicon, Obsidian, Zotero, Xiaoyuzhou podcasts, and Apple Health telemetry — private data stays local, curiosity stays automated.
+- **Genomics × AI:** Population genomics by day; turning repetitive literature reading, writing, and figure pipelines into reusable Agent Skills.
+- **Self-owned, lightweight tools:** Preferring clean static sites, serverless backends, and local-first tools for notes, photos, podcasts, and everyday workflows.
+- **Apple & quantified-self habits:** Apple Silicon, Obsidian, Zotero, Xiaoyuzhou podcasts, and Apple Health telemetry — private data stays close, curiosity stays automated.
 - **Mutation rule:** `同一件事烦到我两次，周末大概率会长出一个新仓库。`
 
 </details>
