@@ -236,8 +236,9 @@ TRACKS: list[dict[str, Any]] = [
         "color_key": "chr4",
         "mid_y": 211,
         "loci": [
-            {"label": "remix-words-funny", "x0": 230, "x1": 500, "strand": ">"},
-            {"label": "my-ielts", "x0": 565, "x1": 820, "strand": "<"},
+            {"label": "remix-words-funny", "x0": 196, "x1": 416, "strand": ">"},
+            {"label": "mots-fr", "x0": 476, "x1": 640, "strand": ">"},
+            {"label": "my-ielts", "x0": 700, "x1": 860, "strand": "<"},
         ],
     },
     {

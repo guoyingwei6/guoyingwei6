@@ -44,9 +44,13 @@
       <td>Self-hosted DNS-over-HTTPS profile for iOS</td>
     </tr>
     <tr>
-      <td rowspan="2"><strong>Word Learning</strong></td>
+      <td rowspan="3"><strong>Word Learning</strong></td>
       <td><a href="https://github.com/guoyingwei6/remix-words-funny"><code>remix&#8209;words&#8209;funny</code></a></td>
       <td>Full-stack English vocabulary learning web app</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/guoyingwei6/mots-fr"><code>mots&#8209;fr</code></a></td>
+      <td>French vocabulary trainer with FSRS spaced repetition, audio &amp; study analytics</td>
     </tr>
     <tr>
       <td><a href="https://github.com/guoyingwei6/my-ielts"><code>my&#8209;ielts</code></a></td>
