@@ -8,7 +8,7 @@
 <rect x="20" y="38" width="124" height="80" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="0.9"/>
 <rect x="32" y="38.5" width="100" height="2.4" rx="1.2" fill="#15803d" opacity="0.9"/>
 <text x="32" y="58" fill="#6e7781" font-size="9" font-weight="600" letter-spacing="0.8" class="mono">52W DEPTH</text>
-<text x="32" y="86" fill="#1f2328" font-size="22" font-weight="700" class="mono">1,728</text>
+<text x="32" y="86" fill="#1f2328" font-size="22" font-weight="700" class="mono">1,730</text>
 <text x="32" y="106" fill="#57606a" font-size="9.5" class="mono">contributions</text>
 <rect x="154" y="38" width="124" height="80" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="0.9"/>
 <rect x="166" y="38.5" width="100" height="2.4" rx="1.2" fill="#0369a1" opacity="0.9"/>
