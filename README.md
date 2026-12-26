@@ -31,27 +31,6 @@
       <td>Photo blog with camera EXIF metadata &amp; custom Chinese/location sync</td>
     </tr>
     <tr>
-      <td rowspan="5"><strong>Daily Tools</strong></td>
-      <td><a href="https://github.com/guoyingwei6/meno"><code>meno</code></a></td>
-      <td>Self-hosted flomo-style knowledge hub on Cloudflare Workers, D1, R2 &amp; MCP</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/guoyingwei6/share-note-cloudflare"><code>share&#8209;note&#8209;cloudflare</code></a></td>
-      <td>Serverless Cloudflare Workers + D1 + R2 backend for Obsidian Share Note</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/guoyingwei6/Xyz2Notion"><code>Xyz2Notion</code></a></td>
-      <td>Xiaoyuzhou podcast sync, transcription, summaries &amp; mind maps to Notion</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/guoyingwei6/live-preview-code-scroll"><code>live&#8209;preview&#8209;code&#8209;scroll</code></a></td>
-      <td>Obsidian plugin for unwrapped, horizontally scrollable code blocks</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/guoyingwei6/codex-project-colors"><code>codex&#8209;project&#8209;colors</code></a></td>
-      <td>macOS companion giving each Codex desktop sidebar project its own color</td>
-    </tr>
-    <tr>
       <td rowspan="3"><strong>Net Routing</strong></td>
       <td><a href="https://github.com/guoyingwei6/clash-academic-rules"><code>clash&#8209;academic&#8209;rules</code></a></td>
       <td>Modular Clash / Mihomo / Shadowrocket ruleset for academic &amp; AI routing</td>

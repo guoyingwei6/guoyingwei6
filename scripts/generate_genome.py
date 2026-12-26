@@ -220,23 +220,10 @@ TRACKS: list[dict[str, Any]] = [
         ],
     },
     {
-        "id": "track2",
-        "title": "Daily Tools",
-        "color_key": "chr2",
-        "mid_y": 163,
-        "loci": [
-            {"label": "meno", "x0": 188, "x1": 244, "strand": ">"},
-            {"label": "share-note-cf", "x0": 274, "x1": 376, "strand": ">"},
-            {"label": "Xyz2Notion", "x0": 414, "x1": 506, "strand": "<"},
-            {"label": "code-scroll", "x0": 548, "x1": 652, "strand": ">"},
-            {"label": "codex-colors", "x0": 702, "x1": 866, "strand": ">"},
-        ],
-    },
-    {
         "id": "track3",
         "title": "Net Routing",
         "color_key": "chr3",
-        "mid_y": 211,
+        "mid_y": 163,
         "loci": [
             {"label": "clash-academic-rules", "x0": 194, "x1": 414, "strand": ">"},
             {"label": "shadowrocket-lazy-custom", "x0": 464, "x1": 674, "strand": "<"},
@@ -247,7 +234,7 @@ TRACKS: list[dict[str, Any]] = [
         "id": "track4",
         "title": "Word Learning",
         "color_key": "chr4",
-        "mid_y": 259,
+        "mid_y": 211,
         "loci": [
             {"label": "remix-words-funny", "x0": 230, "x1": 500, "strand": ">"},
             {"label": "my-ielts", "x0": 565, "x1": 820, "strand": "<"},
@@ -257,7 +244,7 @@ TRACKS: list[dict[str, Any]] = [
         "id": "track5",
         "title": "Research Workflows",
         "color_key": "chr5",
-        "mid_y": 307,
+        "mid_y": 259,
         "loci": [
             {"label": "scientific-research-skills", "x0": 192, "x1": 434, "strand": ">"},
             {"label": "paper-podcast", "x0": 484, "x1": 660, "strand": ">"},
@@ -541,7 +528,7 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
     )
 
     parts.append(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 492" width="900" height="492" role="img" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 444" width="900" height="444" role="img" '
         f'aria-label="IGV Genome Browser profile for {escape(USERNAME)}">'
     )
     parts.append("<defs>")
@@ -584,7 +571,7 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
 
     # Outer frame
     parts.append(
-        f'<rect x="0.75" y="0.75" width="898.5" height="490.5" rx="12" '
+        f'<rect x="0.75" y="0.75" width="898.5" height="442.5" rx="12" '
         f'fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1.2"/>'
     )
 
@@ -706,15 +693,15 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
                 f'stroke="{t["border_subtle"]}" stroke-width="0.8"/>'
             )
 
-    # Vertical dashed gridlines aligned to 25 / 50 / 75 Mb across all 5 tracks
+    # Vertical dashed gridlines aligned to 25 / 50 / 75 Mb across all 4 tracks
     for step in (1, 2, 3):
         gx = 180.0 + (698.0 * step / 4.0)
         parts.append(
-            f'<line x1="{gx:.1f}" y1="96" x2="{gx:.1f}" y2="346" '
+            f'<line x1="{gx:.1f}" y1="96" x2="{gx:.1f}" y2="298" '
             f'stroke="{t["border_subtle"]}" stroke-width="0.85" stroke-dasharray="2,3"/>'
         )
 
-    # 5 named IGV annotation tracks with GTF/BED gene transcript models
+    # 4 named IGV annotation tracks with GTF/BED gene transcript models
     for track in TRACKS:
         color = t[track["color_key"]]
         soft = t[f'{track["color_key"]}_soft']
@@ -743,24 +730,24 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
                 f'font-size="9.5" class="mono">{escape(locus["label"])}</text>'
             )
 
-    # Section divider before BigWig coverage track (y=346)
+    # Section divider before BigWig coverage track (y=298)
     parts.append(
-        f'<line x1="1" y1="346" x2="899" y2="346" stroke="{t["border"]}" stroke-width="1"/>'
+        f'<line x1="1" y1="298" x2="899" y2="298" stroke="{t["border"]}" stroke-width="1"/>'
     )
 
-    # IGV BigWig Coverage Track header (y=368)
+    # IGV BigWig Coverage Track header (y=320)
     parts.append(
-        f'<text x="20" y="368" fill="{t["text_faint"]}" font-size="9.5" font-weight="600" '
+        f'<text x="20" y="320" fill="{t["text_faint"]}" font-size="9.5" font-weight="600" '
         f'letter-spacing="0.9" class="mono">COVERAGE · commits.bw</text>'
     )
     range_text = f'[0 - {metrics["peak_week"]}]'
     range_w = max(48, len(range_text) * 5.8 + 12)
     parts.append(
-        f'<rect x="168" y="356.5" width="{range_w:.1f}" height="16" rx="3" '
+        f'<rect x="168" y="308.5" width="{range_w:.1f}" height="16" rx="3" '
         f'fill="{t["pill_bg"]}" stroke="{t["border"]}" stroke-width="0.7"/>'
     )
     parts.append(
-        f'<text x="{168 + range_w / 2.0:.1f}" y="367.5" text-anchor="middle" fill="{t["text_muted"]}" '
+        f'<text x="{168 + range_w / 2.0:.1f}" y="319.5" text-anchor="middle" fill="{t["text_muted"]}" '
         f'font-size="9" class="mono">{escape(range_text)}</text>'
     )
 
@@ -769,16 +756,16 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
         f'active {metrics["active_weeks"]}/{metrics["num_weeks"]} wk'
     )
     parts.append(
-        f'<text x="878" y="368" text-anchor="end" fill="{t["text_muted"]}" '
+        f'<text x="878" y="320" text-anchor="end" fill="{t["text_muted"]}" '
         f'font-size="10" class="mono">{escape(cov_summary)}</text>'
     )
 
-    # Coverage chart geometry (x=20..878, top_y=386, baseline_y=456, max_h=70px)
+    # Coverage chart geometry (x=20..878, top_y=338, baseline_y=408, max_h=70px)
     chart_x0 = 20.0
     chart_x1 = 878.0
     chart_w = chart_x1 - chart_x0
-    baseline_y = 456.0
-    top_y = 386.0
+    baseline_y = 408.0
+    top_y = 338.0
     max_h = baseline_y - top_y
     n_weeks = metrics["num_weeks"]
     slot_w = chart_w / max(n_weeks, 1)
@@ -867,7 +854,7 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
             f"{escape(callout_text)}</text>"
         )
 
-    # Real month ticks at y=474
+    # Real month ticks at y=426
     for tick_idx, month_label in metrics["month_ticks"]:
         tx = chart_x0 + (tick_idx + 0.5) * slot_w
         parts.append(
@@ -875,7 +862,7 @@ def render_genome_browser_svg(metrics: dict[str, Any], theme_name: str) -> str:
             f'stroke="{t["border"]}" stroke-width="0.9"/>'
         )
         parts.append(
-            f'<text x="{tx:.2f}" y="474" text-anchor="middle" fill="{t["text_faint"]}" '
+            f'<text x="{tx:.2f}" y="426" text-anchor="middle" fill="{t["text_faint"]}" '
             f'font-size="9.5" class="mono">{escape(month_label)}</text>'
         )
 
