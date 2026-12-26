@@ -20,7 +20,7 @@
     <tr>
       <td rowspan="3"><strong>Personal Sites</strong></td>
       <td><a href="https://github.com/guoyingwei6/guoyingwei6.github.io"><code>guoyingwei6.github.io</code></a></td>
-      <td>Minimalist academic homepage &amp; technical notes built with Astro</td>
+      <td>Minimalist academic homepage, technical notes &amp; interactive research map built with Astro</td>
     </tr>
     <tr>
       <td><a href="https://github.com/guoyingwei6/moire"><code>moire</code></a></td>
