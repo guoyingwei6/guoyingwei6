@@ -1,0 +1,45 @@
+name: Update Genome Profile SVGs
+
+on:
+  schedule:
+    # Daily at 00:30 UTC (08:30 CST)
+    - cron: "30 0 * * *"
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_genome.py"
+      - ".github/workflows/update-genome.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate genome browser & QC SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/generate_genome.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No SVG changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore(genome): refresh live coverage & QC SVGs"
+          git push
