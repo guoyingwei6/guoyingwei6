@@ -9,8 +9,9 @@
 
 ```vcf
 ##fileformat=PROFILE_VCF_v4.2
-##SAMPLE=<ID=guoyingwei6,Habitat="Beijing",Stack="Python+TypeScript+Cloudflare",VPS=0>
-##FILTER=<ID=PASS,Description="If a workflow annoys me twice, it mutates into a repo">
+##SAMPLE=<ID=guoyingwei6,Habitat="Beijing",VPS=0>
+##STACK=<Lang="Python+TS",Infra="Cloudflare-Free">
+##FILTER=<ID=PASS,Desc="Annoyed twice -> new repo">
 #CHROM  LOCUS  PHENOTYPE
 ```
 
