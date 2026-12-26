@@ -4,9 +4,6 @@
   <img alt="IGV Genome Browser profile for @guoyingwei6 featuring Genomics × AI annotation tracks and 52-week commit coverage" src="assets/genome-browser-dark.svg" width="100%">
 </picture>
 
-> Population genomicist by training, curious tool-builder by habit.  
-> *白天研究基因组，顺手把科研与日常里的小痛点做成工具。*
-
 ### Track Annotations
 
 <sub><code>##gff-version 3</code> · <code>assembly=GRCh-Me</code> · <code>habitat=Beijing</code> · <code>focus=Genomics × AI</code></sub>
@@ -99,13 +96,13 @@
 </picture>
 
 <details>
-<summary>🧬 Inspect non-coding regions · 顺手看看非编码区</summary>
+<summary>🧬 Inspect non-coding regions</summary>
 
 <br>
 
 - **Genomics × AI:** Population genomics by day; turning repetitive literature reading, writing, and figure pipelines into reusable Agent Skills.
 - **Self-owned, lightweight tools:** Preferring clean static sites, serverless backends, and local-first tools for notes, photos, podcasts, and everyday workflows.
 - **Apple & quantified-self habits:** Apple Silicon, Obsidian, Zotero, Xiaoyuzhou podcasts, and Apple Health telemetry — private data stays close, curiosity stays automated.
-- **Mutation rule:** `同一件事烦到我两次，周末大概率会长出一个新仓库。`
+- **Mutation rule:** If the same friction annoys me twice, it usually turns into a new repository by the weekend.
 
 </details>
