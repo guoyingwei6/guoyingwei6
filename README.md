@@ -23,8 +23,8 @@
       <td>Minimalist academic homepage, technical notes &amp; interactive research map built with Astro</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/guoyingwei6/moire"><code>moire</code></a></td>
-      <td>Personal memo blog synced from Apple Notes &amp; channels</td>
+      <td><a href="https://github.com/guoyingwei6/memoire"><code>memoire</code></a></td>
+      <td>Calm static website &amp; photo gallery synced directly from Apple Notes</td>
     </tr>
     <tr>
       <td><a href="https://github.com/guoyingwei6/exif-photo-blog"><code>exif&#8209;photo&#8209;blog</code></a></td>
@@ -66,8 +66,8 @@
       <td>Automated weekly bilingual two-host audio podcast from paper feeds</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/guoyingwei6/PaperAlert"><code>PaperAlert</code></a></td>
-      <td>Crossref journal tracker with auto-translation &amp; Notion sync</td>
+      <td><a href="https://github.com/guoyingwei6/ZotWatch"><code>ZotWatch</code></a></td>
+      <td>Personalized literature recommender &amp; daily RSS feed powered by Zotero</td>
     </tr>
   </tbody>
 </table>

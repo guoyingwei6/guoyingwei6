@@ -215,7 +215,7 @@ TRACKS: list[dict[str, Any]] = [
         "mid_y": 115,
         "loci": [
             {"label": "guoyingwei6.github.io", "x0": 192, "x1": 405, "strand": ">"},
-            {"label": "moire", "x0": 465, "x1": 605, "strand": "<"},
+            {"label": "memoire", "x0": 465, "x1": 605, "strand": "<"},
             {"label": "exif-photo-blog", "x0": 665, "x1": 862, "strand": ">"},
         ],
     },
@@ -249,7 +249,7 @@ TRACKS: list[dict[str, Any]] = [
         "loci": [
             {"label": "scientific-research-skills", "x0": 192, "x1": 434, "strand": ">"},
             {"label": "paper-podcast", "x0": 484, "x1": 660, "strand": ">"},
-            {"label": "PaperAlert", "x0": 714, "x1": 862, "strand": "<"},
+            {"label": "ZotWatch", "x0": 714, "x1": 862, "strand": "<"},
         ],
     },
 ]
