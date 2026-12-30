@@ -102,7 +102,7 @@
 <rect x="522.4" y="109.5" width="27.8" height="2" rx="1" fill="#ffffff" opacity="0.22"/>
 <rect x="574.7" y="109.0" width="22.3" height="12" rx="2" fill="#3fb950" opacity="0.92"/>
 <rect x="575.7" y="109.5" width="20.3" height="2" rx="1" fill="#ffffff" opacity="0.22"/>
-<text x="535.0" y="135" text-anchor="middle" fill="#8b949e" font-size="9.5" class="mono">moire</text>
+<text x="535.0" y="135" text-anchor="middle" fill="#8b949e" font-size="9.5" class="mono">memoire</text>
 <line x1="665.0" y1="115.0" x2="862.0" y2="115.0" stroke="#3fb950" stroke-width="1.4" stroke-linecap="round"/>
 <rect x="665.0" y="112.0" width="9.0" height="6" rx="1" fill="#3fb950" opacity="0.6"/>
 <rect x="853.0" y="112.0" width="9.0" height="6" rx="1" fill="#3fb950" opacity="0.6"/>
@@ -237,7 +237,7 @@
 <rect x="774.5" y="253.5" width="29.7" height="2" rx="1" fill="#ffffff" opacity="0.22"/>
 <rect x="830.2" y="253.0" width="23.8" height="12" rx="2" fill="#f78166" opacity="0.92"/>
 <rect x="831.2" y="253.5" width="21.8" height="2" rx="1" fill="#ffffff" opacity="0.22"/>
-<text x="788.0" y="279" text-anchor="middle" fill="#8b949e" font-size="9.5" class="mono">PaperAlert</text>
+<text x="788.0" y="279" text-anchor="middle" fill="#8b949e" font-size="9.5" class="mono">ZotWatch</text>
 <line x1="1" y1="298" x2="899" y2="298" stroke="#30363d" stroke-width="1"/>
 <text x="20" y="320" fill="#6e7681" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">COVERAGE · commits.bw</text>
 <rect x="168" y="308.5" width="64.2" height="16" rx="3" fill="#21262d" stroke="#30363d" stroke-width="0.7"/>
