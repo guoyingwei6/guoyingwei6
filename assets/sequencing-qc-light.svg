@@ -8,7 +8,7 @@
 <rect x="20" y="38" width="124" height="80" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="0.9"/>
 <rect x="32" y="38.5" width="100" height="2.4" rx="1.2" fill="#15803d" opacity="0.9"/>
 <text x="32" y="58" fill="#6e7781" font-size="9" font-weight="600" letter-spacing="0.8" class="mono">52W DEPTH</text>
-<text x="32" y="86" fill="#1f2328" font-size="22" font-weight="700" class="mono">1,827</text>
+<text x="32" y="86" fill="#1f2328" font-size="22" font-weight="700" class="mono">1,850</text>
 <text x="32" y="106" fill="#57606a" font-size="9.5" class="mono">contributions</text>
 <rect x="154" y="38" width="124" height="80" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="0.9"/>
 <rect x="166" y="38.5" width="100" height="2.4" rx="1.2" fill="#0369a1" opacity="0.9"/>
@@ -18,43 +18,43 @@
 <rect x="288" y="38" width="124" height="80" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="0.9"/>
 <rect x="300" y="38.5" width="100" height="2.4" rx="1.2" fill="#b45309" opacity="0.9"/>
 <text x="300" y="58" fill="#6e7781" font-size="9" font-weight="600" letter-spacing="0.8" class="mono">PUBLIC LOCI</text>
-<text x="300" y="86" fill="#1f2328" font-size="22" font-weight="700" class="mono">28</text>
+<text x="300" y="86" fill="#1f2328" font-size="22" font-weight="700" class="mono">27</text>
 <text x="300" y="106" fill="#57606a" font-size="9.5" class="mono">original repos</text>
 <line x1="428" y1="20" x2="428" y2="116" stroke="#d1d5db" stroke-width="1"/>
 <text x="448" y="26" fill="#6e7781" font-size="9.5" font-weight="600" letter-spacing="1.0" class="mono">BASE COMPOSITION · CODEBASE SPECTRUM</text>
 <text x="880" y="26" text-anchor="end" fill="#57606a" font-size="9.5" class="mono">code repos only</text>
 <g clip-path="url(#qc-bar-clip)">
 <rect x="448.0" y="40" width="432.0" height="16" fill="#eceef1"/>
-<rect x="448.00" y="40" width="168.48" height="16" fill="#0891b2"/>
-<line x1="616.48" y1="40" x2="616.48" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
-<rect x="616.48" y="40" width="143.42" height="16" fill="#1d4ed8"/>
-<line x1="759.90" y1="40" x2="759.90" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
-<rect x="759.90" y="40" width="77.76" height="16" fill="#ca8a04"/>
-<line x1="837.66" y1="40" x2="837.66" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
-<rect x="837.66" y="40" width="27.22" height="16" fill="#7c3aed"/>
-<line x1="864.88" y1="40" x2="864.88" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
-<rect x="864.88" y="40" width="5.18" height="16" fill="#ff3e00"/>
-<line x1="870.06" y1="40" x2="870.06" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
-<rect x="870.06" y="40" width="9.94" height="16" fill="#9ca3af"/>
+<rect x="448.00" y="40" width="162.43" height="16" fill="#0891b2"/>
+<line x1="610.43" y1="40" x2="610.43" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
+<rect x="610.43" y="40" width="138.24" height="16" fill="#1d4ed8"/>
+<line x1="748.67" y1="40" x2="748.67" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
+<rect x="748.67" y="40" width="87.70" height="16" fill="#ca8a04"/>
+<line x1="836.37" y1="40" x2="836.37" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
+<rect x="836.37" y="40" width="26.78" height="16" fill="#7c3aed"/>
+<line x1="863.15" y1="40" x2="863.15" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
+<rect x="863.15" y="40" width="6.48" height="16" fill="#ff3e00"/>
+<line x1="869.63" y1="40" x2="869.63" y2="56" stroke="#fafaf9" stroke-width="1.4"/>
+<rect x="869.63" y="40" width="10.37" height="16" fill="#9ca3af"/>
 </g>
 <circle cx="452" cy="72.8" r="4" fill="#0891b2"/>
 <text x="462" y="76" fill="#1f2328" font-size="10.5" font-weight="500" class="sans">TypeScript</text>
-<text x="580" y="76" text-anchor="end" fill="#57606a" font-size="10" class="mono">39.0%</text>
+<text x="580" y="76" text-anchor="end" fill="#57606a" font-size="10" class="mono">37.6%</text>
 <circle cx="602" cy="72.8" r="4" fill="#1d4ed8"/>
 <text x="612" y="76" fill="#1f2328" font-size="10.5" font-weight="500" class="sans">Python</text>
-<text x="730" y="76" text-anchor="end" fill="#57606a" font-size="10" class="mono">33.2%</text>
+<text x="730" y="76" text-anchor="end" fill="#57606a" font-size="10" class="mono">32.0%</text>
 <circle cx="752" cy="72.8" r="4" fill="#ca8a04"/>
 <text x="762" y="76" fill="#1f2328" font-size="10.5" font-weight="500" class="sans">JavaScript</text>
-<text x="880" y="76" text-anchor="end" fill="#57606a" font-size="10" class="mono">18.0%</text>
+<text x="880" y="76" text-anchor="end" fill="#57606a" font-size="10" class="mono">20.3%</text>
 <circle cx="452" cy="93.8" r="4" fill="#7c3aed"/>
 <text x="462" y="97" fill="#1f2328" font-size="10.5" font-weight="500" class="sans">CSS</text>
-<text x="580" y="97" text-anchor="end" fill="#57606a" font-size="10" class="mono">6.3%</text>
+<text x="580" y="97" text-anchor="end" fill="#57606a" font-size="10" class="mono">6.2%</text>
 <circle cx="602" cy="93.8" r="4" fill="#ff3e00"/>
 <text x="612" y="97" fill="#1f2328" font-size="10.5" font-weight="500" class="sans">Svelte</text>
-<text x="730" y="97" text-anchor="end" fill="#57606a" font-size="10" class="mono">1.2%</text>
+<text x="730" y="97" text-anchor="end" fill="#57606a" font-size="10" class="mono">1.5%</text>
 <circle cx="752" cy="93.8" r="4" fill="#9ca3af"/>
 <text x="762" y="97" fill="#1f2328" font-size="10.5" font-weight="500" class="sans">Other</text>
-<text x="880" y="97" text-anchor="end" fill="#57606a" font-size="10" class="mono">2.3%</text>
+<text x="880" y="97" text-anchor="end" fill="#57606a" font-size="10" class="mono">2.4%</text>
 <circle cx="452" cy="117.5" r="3.2" fill="#15803d"/>
 <text x="461" y="121" fill="#57606a" font-size="9.5" class="mono">QC PASS · Q30+ · Genomics × AI · auto-synced via GitHub Actions</text>
 </svg>
